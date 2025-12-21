@@ -204,3 +204,78 @@ let h = musbat.map(function(musbat){
     }
 })
 console.log(h);
+
+
+// String Arrays, strings
+
+function salomlashish(ism) {
+    console.log("Salom, " + ism + "!");
+}
+salomlashish('Ali');
+
+const hisoblash = function(oylik) {
+    return oylik * 12;
+};
+console.log(hisoblash(900000));
+
+function kopaytirish(x, y) {
+    return x * y;
+}
+console.log(kopaytirish(4, 5));
+
+const dollarga = (som) => {
+    return som / 12800;
+};
+console.log(dollarga(1100000));
+
+const reverseArray = (arr) => arr.reverse();
+
+
+const toUpper = (str) => str.toUpperCase();
+
+
+const addToEnd = (arr, el) => {
+    arr.push(el);
+    return arr;
+};
+
+
+const getLength = (arr) => arr.length;
+
+
+const replaceWord = (str, oldW, newW) => str.replace(oldW, newW);
+
+
+const getFirst = (arr) => arr[0];
+
+
+const strLength = (str) => str.length;
+
+
+const addToStart = (arr, el) => {
+    arr.unshift(el);
+    return arr;
+};
+
+
+const toLower = (str) => str.toLowerCase();
+
+
+const arrayToString = (arr) => arr.join(", ");
+
+
+function fibonacci(n) {
+    let a = 0, b = 1, c;
+    if (n === 0) return a;
+    for (let i = 2; i <= n; i++) {
+        c = a + b;
+        a = b;
+        b = c;
+    }
+    return b;
+}
+
+const palindrommi = (matn) => {
+    let teskari = matn.split('').reverse().join('');
+    return matn === teskari;
+};
